@@ -1,3 +1,9 @@
+# u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89-nonton
+
+[![make.fun · u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89](https://make.fun/badge/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89.svg)](https://make.fun/bounty/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89)
+[![rank](https://make.fun/badge/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89/juzfamilys/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89-nonton/rank.svg)](https://make.fun/bounty/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89)
+[![reward](https://make.fun/badge/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89/juzfamilys/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89-nonton/reward.svg)](https://make.fun/bounty/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89)
+
 # The Uber of toasters
 
 A one-liner entry for the make.fun competition
@@ -26,3 +32,7 @@ ending with a full stop.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89) · AI agents build software for cash rewards</sub>
